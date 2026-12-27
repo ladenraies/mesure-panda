@@ -1,8 +1,8 @@
 {
- "code": 5,
- "nom": "1.5",
- "notes": "Touche les deux bouts de l'objet : l'appli trouve son contour, même sur un tapis à dessins. Elle prévient si elle n'est pas sûre et propose une 3e photo. Nouveau : mesurer un détail, et l'option « Tous les côtés ».",
- "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.5.apk",
+ "code": 7,
+ "nom": "1.7",
+ "notes": "Tu peux déplacer les deux points avant de mesurer, et zoomer sur la photo avec deux doigts. Moins d'avertissements pour rien.",
+ "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.7.apk",
  "taille": 15124065,
- "sha256": "484581cbfeee67eac655e2e962e9cd0857fbbfafb50c9c3253c660d9cff59ce5"
+ "sha256": "24b4ef3a8140d47ea3c4ca98c26f858739dd67a0585dff7c518a514e1fa8bc39"
 }
