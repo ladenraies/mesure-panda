@@ -1,10 +1,10 @@
 {
- "code": 12,
- "nom": "1.12",
- "notes": "Nouvelle aide à la visée : touche les deux bouts de l'objet, puis suis les flèches. Amène le cercle sur le point orange, la photo part toute seule. Un petit dessin montre où placer le téléphone.",
+ "code": 13,
+ "nom": "1.13",
+ "notes": "Plus simple à viser : l'image se fige toute seule, tu places les deux bouts tranquillement avec une loupe. Objets de moins de 13 cm : 2 photos seulement, et placement moins sévère. Le calcul part tout seul et les cotes s'affichent en haut, boutons toujours visibles.",
  "apk_mini": 8,
- "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.12.zip",
- "taille": 1000817,
- "sha256": "c6715acecf6ddf0d4531c7e645888c0513d640c3046624443c6b7aae58cc6731",
- "signature": "mVAcD74AaCiBI9Ok9ZLKGBLc2ujh5IUSlSNY4SFFZwgoBDM0oRCmbAI+cv6akrSGtlE9C826rSR/HVvF2wJ6Mx+YJqL4TXiez7YFKWJsibHP0RMBg0jNHSHr5aGFaxvZDvtI2Hs7YTs2/EX8mDxcpMwd0D8XBZkpVnGgV6IhVCx0DbsFSpb97KelVveGS4XYZDKF0NtutINZAHk0ikkpduZvY46evfz6ZxRBHujZtKS+W6Bn/oBWv5G/NueJxZCzUGpr5hdLXv8sf2hJgjS9qOLAHQK+qt6gUKWoayeRR5CrB3yWySLX2EXbVaaGkwBEZILDhw/ExcNjCcilgHtSkMlB7iulxyPXzGBAzihieaGbMEMgj3VC5CPjbZ88GE4lES2YOkiWvbbsaXvGkGnFAGZK7EVVWWWJ2S1hDzjzD96KGZj5MJoV1xj0DjoWXntWQ4pnKNJ1S1YorduZ2QPiZ1sJ0/EIC22gt+9Yh8BpI+lKzOK4GcM226O0doYgfpNA"
+ "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.13.zip",
+ "taille": 1002448,
+ "sha256": "d3851f102fd6a2bd9c3dcff624c2de0ed345d702380c8632550f67fa754b64a6",
+ "signature": "h0PVMZCODzr0oBdbo0Sq5CitK0Y3mDMyVypxVuphubbK6s99pV+WxaMdrH80ieS4K+cTvzRg3sSc3jxGilXWzDogpIiF8Try2s4c2Fep067QJokAzI/8sBG/tHTUgGh77XqUuviH6DrTcySCMLhG5HMAwQFzAaUhfpw5vhx3NXiDbqLm2ne0XM5p/EkhXGs/G1bOOJpAx1BTx2L7Kt6X/IQ0pvq4PLQWTpaQ5rjMkXmG9UhPVKV0cF5u+zWF2DrKKoC/uZQ+GMWEFpB4W75Jksf7qQhH1d44UVomuMkFkX+ClEwyueL0W7+PqbnNnZaVwJEVwlDDbFCw8AV08rbktcrmpXtg4YX/YBVahGH4m1yN2B4Gkp8IQpwhYc24iNK2cVmodq5qvfzJXRujL/98ydf61UwIGmaFnbGuDi46057fhGR1TPblVJfNl9QliLYX4/AVWSLvYxTMFr7KJkRXiG1WCQg66n9jAUAaOVdPT8CTQAOv3lgcIYO6pzxsg+jq"
 }
