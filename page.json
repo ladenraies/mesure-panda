@@ -1,10 +1,10 @@
 {
- "code": 9,
- "nom": "1.9",
- "notes": "L'appli choisit l'objectif principal du téléphone au lieu du grand-angle : longueurs plus justes. Bouton « Changer d'objectif ».",
+ "code": 10,
+ "nom": "1.10",
+ "notes": "Longueur plus juste pour les objets pointus (couteaux). Le grand-angle reste si tu le choisis. L'appli dit la marge d'erreur des objets irréguliers.",
  "apk_mini": 8,
- "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.9.zip",
- "taille": 991062,
- "sha256": "a70ddb168d896e7f198efdb768b89befee944ddbd337eb6dbd581f32f60734ac",
- "signature": "kO2hpZWXV7m0GI2VA6DoEPurU5VsPj50911PTeniPd9qRIk/0DQ6nDD7JVUSt+AOkzBUKq7WYja06ouhZGYoKCiTgcStJINE+Z/cB6TgPBxJNa7e41Gja4z3CimYxCXG33rv210RZ7QZBdYNtc/OmsQ/1METNhITjXxEjaeRaeZQLdiG6PSDCiXCxBB/fj6sn/xCCRRMt4M2c0epggCFYNqLOEN8u8uXjJnq8Ho0HSKW6RA8FmetaiXS9XLPKDHgVpAjh+3qftDqdy8B2coHISSEhNKY283oIckYLRF72VhpUZkrb15q9lWjzmrPbEDpgLiz1oPJwBP5KEooz9KI2alaVXoyl6nDh8M3ztTqijNBvL7c7LGvGbZXgb4fSo0ELgGFwawjCf8fpn27k3jtDJTrQ1xHisNnhpdz/QfZWFvA23WCW6O4e9XxnkvMKmx5hRbJdLOH+GVFd5mlda8Ja34Vtxt2CixrCDKA4ARdRzztnDaZwBLhW/msSBJq/Fjd"
+ "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.10.zip",
+ "taille": 991723,
+ "sha256": "8e0e1e8badd7d5809bfa6f84025cf55699eb7985f5b71f4931d677ceb0e6a58e",
+ "signature": "L+uMchGddKXld0QWlt1jF1qvKBJeT6g4h2sjFUEjJkaJmsRKa2OU5C/YZIpVSvAkvzw72NJNX1I/3GPD+qq7hqJ+dNfXA+Ou0ae4cbfMPrlfnlANjgHnhsXU37+ABR57rQHyDE58z/CqemkvjHr2eWS7dCNk7pjLDsXhZ5G600mQ8DyUOGs7rXZEio6CzACHzxMq+avAIm4ZDpscoQIZqwNbw0vwss46vvDDpMysuSKhlcIuSvg3vjYdaxCErPXebTA07Apa4Fn2E1E1HoDp0cEfUQU4g+vM/ZEAogLf9W3Z7P95rlYvujnrjDgJIEpaSzoWXscfz6QGxYkR08n1c+OWH6ZQhG7jIP1Yykl8bQcklxaX3e1lImgA0NpojMgSTyEiQuc/uCVlK4sh7fvfnnLS5F0CWKvSee0Bv5loKGWhiih2B3+xyvOiFgTADDum57JPYn3R+ZaGw190+ptuTBon4P0dgXIwh+YcrH/cbLvo3O9lga8AIVimWjUX7NzW"
 }
