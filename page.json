@@ -1,10 +1,10 @@
 {
- "code": 14,
- "nom": "1.14",
- "notes": "Plus besoin de placer le téléphone : après avoir touché les deux bouts, passe doucement au-dessus de l'objet, puis sur le côté. L'appli prend toute seule les bonnes images au passage. Le bouton rond marche aussi, de façon moins sévère.",
+ "code": 15,
+ "nom": "1.15",
+ "notes": "Longueur plus juste : l'appli cherche quelques secondes une image bien au-dessus de chaque bout (suis la flèche vers le bout orange), sans jamais te bloquer. Meilleur calcul pour les objets arrondis, et avertissement plus réaliste.",
  "apk_mini": 8,
- "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.14.zip",
- "taille": 1003782,
- "sha256": "2da9e2d7c9461f10e74e6acfc5716e435ace324f27f01fdd080c933568f69dca",
- "signature": "XDTI7SzFwXqzsaCqtbltBh7RFs+vEl8e0dcZ7cDBImgAP/sJxidyXsZqZNKoR7AP5snomzio5Y6fLRXKc7ev/5uQioKbVKj3NNTXtWIJDC/UiyLbvZqkqJKEOii52OEDvKWGRAoyYQakzTqbIDmSufdrEk/I3wTeaMfS5t3pI8j/+iAwbKiNorZKJsq/56ge7MoeeDqeXV/IJWvblbPR6+vxn0Z0XVJh/wvc52IBwNdGciKEbupx33RgLCk/MGJqqHG+Ize83NufsfuEzqx1VXMiv5sT1ETswrG2aCBUHXBErRlgk3059AYw1NJTrw1oCZlg5wVKkUmziZbNBb/TYceRNxa4BZOXTpjUAf2gweQFSz0uVi1FpkSd4sse9dqlfA8jKSmH8v5WGvPFCqvAQqFtPm00wG7EAhn1pJmk1T2XgVguBd8Y5WVO3USIeVKuj1kMnTZ5HdN9EgsWKabh14AC4VmiHMcAuIbL86UTKM654yaq709go/URNr/LZkh8"
+ "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.15.zip",
+ "taille": 1003961,
+ "sha256": "552aae316462ded701d3093c7e157442c38c51af2cb13eaf9f046d2df03a6ef1",
+ "signature": "NqYuvHsIFf+wceezyH+ZflYaDW3043sSZbixixPeOToHRGvZds4gx67ec0E6aZhwz+xCVc2unHQsE3OuiNKiwKGKLOLGoxYrqVfsln9K/u2bzmRGCfzLPrWNm0V095EFYZZH/r3SCKZ+W+P/61QF2ZID8xoyY6Vr1aGD3y+Jm83bNjPFElqGfKzogDo0EMcrd/wHhswdHM2/ly4ACGqQ8mwTGtEkKpjdD3iIxuDckU2eTKCqyBN0hB3pJwx5splhDfO/txZtZiQ2hnD1OTwacYp7P0CjVetpUA1jKWCyQldNADZwRPJP2rDDa9umbCxuC5iT8dcHyK4NHyDPvrGmqiVqT381gWSg89pA8vzkH2MiGnzOWb0D4G/vEWbTQ7mfmKjEhmpoAKDIEX8sLA+voYQq85jQhDtG0KHPoBMiriYI1D3dW1vuLM2JddzclcqCNEoTqvZ8+yYr8zj5A1YpjIVe+2bTtJtRTmLRR5rxCpr7UBL1h4aL2LfKT0Gwmohd"
 }
