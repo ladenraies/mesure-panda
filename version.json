@@ -1,8 +1,8 @@
 {
- "code": 2,
- "nom": "1.2",
- "notes": "Mise à jour depuis l'appli.",
- "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.2.apk",
- "taille": 1016847,
- "sha256": "a070bf5de05c4878084c7c4391c272a5f581cf49257660ffb05a31694c12ec9d"
+ "code": 3,
+ "nom": "1.3",
+ "notes": "Touche l'objet à mesurer sur la photo. Nouveau : « Deux bouts » pour mesurer une longueur, même sur une table à motifs. Alerte si l'objet est coupé.",
+ "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.3.apk",
+ "taille": 1020943,
+ "sha256": "ead8653e0659d1e65accd1ed649bf8330cc99e36b72b8413da547892a682683c"
 }
