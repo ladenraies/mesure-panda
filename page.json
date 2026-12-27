@@ -1,0 +1,10 @@
+{
+ "code": 9,
+ "nom": "1.9",
+ "notes": "L'appli choisit l'objectif principal du téléphone au lieu du grand-angle : longueurs plus justes. Bouton « Changer d'objectif ».",
+ "apk_mini": 8,
+ "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.9.zip",
+ "taille": 991062,
+ "sha256": "a70ddb168d896e7f198efdb768b89befee944ddbd337eb6dbd581f32f60734ac",
+ "signature": "kO2hpZWXV7m0GI2VA6DoEPurU5VsPj50911PTeniPd9qRIk/0DQ6nDD7JVUSt+AOkzBUKq7WYja06ouhZGYoKCiTgcStJINE+Z/cB6TgPBxJNa7e41Gja4z3CimYxCXG33rv210RZ7QZBdYNtc/OmsQ/1METNhITjXxEjaeRaeZQLdiG6PSDCiXCxBB/fj6sn/xCCRRMt4M2c0epggCFYNqLOEN8u8uXjJnq8Ho0HSKW6RA8FmetaiXS9XLPKDHgVpAjh+3qftDqdy8B2coHISSEhNKY283oIckYLRF72VhpUZkrb15q9lWjzmrPbEDpgLiz1oPJwBP5KEooz9KI2alaVXoyl6nDh8M3ztTqijNBvL7c7LGvGbZXgb4fSo0ELgGFwawjCf8fpn27k3jtDJTrQ1xHisNnhpdz/QfZWFvA23WCW6O4e9XxnkvMKmx5hRbJdLOH+GVFd5mlda8Ja34Vtxt2CixrCDKA4ARdRzztnDaZwBLhW/msSBJq/Fjd"
+}
