@@ -1,8 +1,8 @@
 {
- "code": 4,
- "nom": "1.4",
- "notes": "Toucher l'objet marche aussi sur la photo de biais. Si le contour n'est pas trouvé, les deux ronds se placent là où tu as touché.",
- "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.4.apk",
- "taille": 1020943,
- "sha256": "ea3e495abdf61dc2fca1c16feeb2d118cdfe9907a64ef3c602169e1539fd5a90"
+ "code": 5,
+ "nom": "1.5",
+ "notes": "Touche les deux bouts de l'objet : l'appli trouve son contour, même sur un tapis à dessins. Elle prévient si elle n'est pas sûre et propose une 3e photo. Nouveau : mesurer un détail, et l'option « Tous les côtés ».",
+ "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.5.apk",
+ "taille": 15124065,
+ "sha256": "484581cbfeee67eac655e2e962e9cd0857fbbfafb50c9c3253c660d9cff59ce5"
 }
