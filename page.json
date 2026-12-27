@@ -1,10 +1,10 @@
 {
- "code": 10,
- "nom": "1.10",
- "notes": "Longueur plus juste pour les objets pointus (couteaux). Le grand-angle reste si tu le choisis. L'appli dit la marge d'erreur des objets irréguliers.",
+ "code": 11,
+ "nom": "1.11",
+ "notes": "Bien plus précis avec 3 photos : à plat au-dessus d'un bout, à plat au-dessus de l'autre bout, puis de biais. Le grand-angle convient. Hauteur des objets arrondis améliorée. Photos remises dans le bon sens.",
  "apk_mini": 8,
- "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.10.zip",
- "taille": 991723,
- "sha256": "8e0e1e8badd7d5809bfa6f84025cf55699eb7985f5b71f4931d677ceb0e6a58e",
- "signature": "L+uMchGddKXld0QWlt1jF1qvKBJeT6g4h2sjFUEjJkaJmsRKa2OU5C/YZIpVSvAkvzw72NJNX1I/3GPD+qq7hqJ+dNfXA+Ou0ae4cbfMPrlfnlANjgHnhsXU37+ABR57rQHyDE58z/CqemkvjHr2eWS7dCNk7pjLDsXhZ5G600mQ8DyUOGs7rXZEio6CzACHzxMq+avAIm4ZDpscoQIZqwNbw0vwss46vvDDpMysuSKhlcIuSvg3vjYdaxCErPXebTA07Apa4Fn2E1E1HoDp0cEfUQU4g+vM/ZEAogLf9W3Z7P95rlYvujnrjDgJIEpaSzoWXscfz6QGxYkR08n1c+OWH6ZQhG7jIP1Yykl8bQcklxaX3e1lImgA0NpojMgSTyEiQuc/uCVlK4sh7fvfnnLS5F0CWKvSee0Bv5loKGWhiih2B3+xyvOiFgTADDum57JPYn3R+ZaGw190+ptuTBon4P0dgXIwh+YcrH/cbLvo3O9lga8AIVimWjUX7NzW"
+ "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.11.zip",
+ "taille": 996508,
+ "sha256": "1501168cbddf25b1ce588869c70b5bd15f22f57e8e20c9ad3f4df66c68274de4",
+ "signature": "cIR+HP9FKZ6aPcCxFDQkr9kIPsNDFXCIl0QT0P/T+xSJr3le1zB2YIrV744VIugfK8iT+2hONPBOsik23rFnHJlRS5kuz8qafoCotENF5XtU/TByOWya+EJFjsXihIPWvGdT/aLYpvPFKpaAhgNWcuhbJP29LUOUUw6Ra6AL+zdf5CCURQIsDrB2xSFLOsKmMzdNnWEheI3qgmNL1MbiF5/dl6JznyK3/PIckes6t7P3mkFRkhsZl+l56a5fOnhzOPbSGbEL2EOMYvsbwYZ5IJsopFdALCBTO709UZ9/i0k1EJUJz5gIuP4gpyPHLQBhyYuGhwEZvLCs2rBmc5/cbQxPrGThdR682/wzGLD8h8fB5MCtFSev2OrW9oLusMfHXsEpYXQ+n3sHuFPaOmi+OxKuk7bcfCZW5asZgSSC59W2LRdz3g0z6HjvVkRPgANkPR5EwD9zUO1y1lsuejM88A0vzTzF9ERxH3pt+aobZ1grqH7oeZpCFQXf0DS2gLNq"
 }
