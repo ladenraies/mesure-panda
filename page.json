@@ -1,10 +1,10 @@
 {
- "code": 11,
- "nom": "1.11",
- "notes": "Bien plus précis avec 3 photos : à plat au-dessus d'un bout, à plat au-dessus de l'autre bout, puis de biais. Le grand-angle convient. Hauteur des objets arrondis améliorée. Photos remises dans le bon sens.",
+ "code": 12,
+ "nom": "1.12",
+ "notes": "Nouvelle aide à la visée : touche les deux bouts de l'objet, puis suis les flèches. Amène le cercle sur le point orange, la photo part toute seule. Un petit dessin montre où placer le téléphone.",
  "apk_mini": 8,
- "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.11.zip",
- "taille": 996508,
- "sha256": "1501168cbddf25b1ce588869c70b5bd15f22f57e8e20c9ad3f4df66c68274de4",
- "signature": "cIR+HP9FKZ6aPcCxFDQkr9kIPsNDFXCIl0QT0P/T+xSJr3le1zB2YIrV744VIugfK8iT+2hONPBOsik23rFnHJlRS5kuz8qafoCotENF5XtU/TByOWya+EJFjsXihIPWvGdT/aLYpvPFKpaAhgNWcuhbJP29LUOUUw6Ra6AL+zdf5CCURQIsDrB2xSFLOsKmMzdNnWEheI3qgmNL1MbiF5/dl6JznyK3/PIckes6t7P3mkFRkhsZl+l56a5fOnhzOPbSGbEL2EOMYvsbwYZ5IJsopFdALCBTO709UZ9/i0k1EJUJz5gIuP4gpyPHLQBhyYuGhwEZvLCs2rBmc5/cbQxPrGThdR682/wzGLD8h8fB5MCtFSev2OrW9oLusMfHXsEpYXQ+n3sHuFPaOmi+OxKuk7bcfCZW5asZgSSC59W2LRdz3g0z6HjvVkRPgANkPR5EwD9zUO1y1lsuejM88A0vzTzF9ERxH3pt+aobZ1grqH7oeZpCFQXf0DS2gLNq"
+ "zip": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/page-1.12.zip",
+ "taille": 1000817,
+ "sha256": "c6715acecf6ddf0d4531c7e645888c0513d640c3046624443c6b7aae58cc6731",
+ "signature": "mVAcD74AaCiBI9Ok9ZLKGBLc2ujh5IUSlSNY4SFFZwgoBDM0oRCmbAI+cv6akrSGtlE9C826rSR/HVvF2wJ6Mx+YJqL4TXiez7YFKWJsibHP0RMBg0jNHSHr5aGFaxvZDvtI2Hs7YTs2/EX8mDxcpMwd0D8XBZkpVnGgV6IhVCx0DbsFSpb97KelVveGS4XYZDKF0NtutINZAHk0ikkpduZvY46evfz6ZxRBHujZtKS+W6Bn/oBWv5G/NueJxZCzUGpr5hdLXv8sf2hJgjS9qOLAHQK+qt6gUKWoayeRR5CrB3yWySLX2EXbVaaGkwBEZILDhw/ExcNjCcilgHtSkMlB7iulxyPXzGBAzihieaGbMEMgj3VC5CPjbZ88GE4lES2YOkiWvbbsaXvGkGnFAGZK7EVVWWWJ2S1hDzjzD96KGZj5MJoV1xj0DjoWXntWQ4pnKNJ1S1YorduZ2QPiZ1sJ0/EIC22gt+9Yh8BpI+lKzOK4GcM226O0doYgfpNA"
 }
