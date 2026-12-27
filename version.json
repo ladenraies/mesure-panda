@@ -1,8 +1,8 @@
 {
- "code": 7,
- "nom": "1.7",
- "notes": "Tu peux déplacer les deux points avant de mesurer, et zoomer sur la photo avec deux doigts. Moins d'avertissements pour rien.",
- "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.7.apk",
- "taille": 15124065,
- "sha256": "24b4ef3a8140d47ea3c4ca98c26f858739dd67a0585dff7c518a514e1fa8bc39"
+ "code": 8,
+ "nom": "1.8",
+ "notes": "Les prochaines mises à jour se feront dans l'appli, sans réinstaller et sans le bloqueur Samsung. Objets bien nets : cotes plus justes.",
+ "apk": "https://raw.githubusercontent.com/ladenraies/mesure-panda/main/mesure-panda-1.8.apk",
+ "taille": 15136418,
+ "sha256": "91e6378a5ca7955fae8ca49a08cbb88f0d7c8887cbe02c9a6f0d26ed92dc555c"
 }
